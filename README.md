@@ -14,7 +14,7 @@
 
 - 🤖 I build LLM systems, voice agents & CV pipelines that survive **production**, not just demos
 - 🎙️ Day job: real-time AI for hiring @ **Volumetree** (LiveKit, LangChain, the works)
-- 🌱 Nights: shipping side projects like [**Mimicr**](https://mimicr.rht21.site) & [**Zapis**](https://notes.rht21.in)
+- 🌱 Nights: shipping side projects like [**Zapis**](https://notes.rht21.in)
 - 💬 Got a half-baked idea at 2am? That's where the good ones start — [let's build it](https://rht21.in)
 
 ```text
